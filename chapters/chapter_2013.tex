@@ -1,4 +1,4 @@
-\chapter{2013:Martin Karplus and Michael Levitt and Arieh Warshel}
+\chapter{2013: Martin Karplus, Michael Levitt, and Arieh Warshel}
 
 \label{chap:chemistry2013}
 
@@ -17,6 +17,12 @@ Martin Karplus was born in 1930 in Vienna, Austria.
 \subsection*{Career and Major Research}
 
 Karplus earned a bachelor's degree from Harvard University in 1950 and a doctorate from the California Institute of Technology in 1953. He became a professor at Harvard University, where he pioneered the use of molecular dynamics to simulate the motion of macromolecules and co-developed methods that combine quantum and classical mechanics.
+
+His career in theoretical chemistry began with nuclear magnetic resonance, and in 1959, while at the University of Illinois, he derived the equation that bears his name, relating certain magnetic couplings between nuclei to the angles of the chemical bonds joining them. The Karplus equation became an everyday tool for determining molecular structure from NMR spectra, and it is still taught to students of chemistry. After returning to Harvard in 1960 he turned increasingly to the theory of chemical dynamics, and in the 1970s he and his colleagues carried out the first molecular dynamics simulations of a folded protein, following the motion of every atom over time.
+
+\subsection*{The Work in Detail}
+
+Classical molecular dynamics treats each atom as a point mass moving under forces derived from a potential energy function. Karplus's group showed that, with enough computing power, such simulations could describe the internal motions of a protein realistically, including the fluctuations and conformational changes that are invisible in a static crystal structure. The simulations required a practical description of the forces between atoms, which the group developed into the CHARMM program. CHARMM provided a complete set of parameters for proteins and other biomolecules and became one of the standard software packages of computational chemistry. Karplus also advanced hybrid quantum-classical methods, in which the bonds being broken and formed in a reaction are treated by quantum mechanics while the rest of the molecule is treated classically, allowing chemical reactions inside enzymes to be simulated.
 
 \subsection*{Nobel Prize-winning Work}
 
@@ -38,11 +44,13 @@ The computational methods he developed, including the CHARMM program, are standa
 
 \subsection*{Modern Developments}
 
-Karplus's molecular dynamics simulations of proteins, combining quantum and classical mechanics, founded the field of computational biochemistry. His methods are now used to study enzyme mechanisms, drug binding, and protein folding, and hybrid QM/MM techniques based on his work are standard tools in drug design and biophysics.
+Karplus's molecular dynamics simulations of proteins, together with his work combining quantum and classical mechanics, helped establish computational biochemistry. His methods are used to study enzyme mechanisms, drug binding, and protein folding, and hybrid QM/MM techniques based on this work are important tools in drug design and biophysics.
 
 \subsection*{Selected Publications}
 
 "CHARMM: A Program for Macromolecular Energy, Minimization, and Dynamics Calculations" (Journal of Computational Chemistry, 1983)
+
+"Dynamics of Folded Proteins" (Nature, 1977)
 
 \clearpage
 
@@ -56,6 +64,12 @@ Michael Levitt was born in 1947 in Pretoria, South Africa.
 
 Levitt studied at King's College London and received his doctorate from the University of Cambridge in 1971. He became a professor at Stanford University. He carried out some of the first molecular dynamics simulations of proteins and, with Arieh Warshel, developed a combined quantum and classical description of enzyme reactions.
 
+His doctoral work at Cambridge used the earliest generations of computers to model the conformations of biological molecules, and it convinced him that simplified physical models could capture the essential behavior of proteins. In 1975, together with Arieh Warshel, he published the first simulation of protein folding, in which a small protein was shown to fold toward its native structure on the computer. The key idea was to represent the protein not atom by atom but with simplified units, a strategy now known as coarse graining, which makes it possible to simulate systems and timescales that are beyond the reach of detailed atomic models.
+
+\subsection*{The Work in Detail}
+
+Levitt's approach was deliberately multiscale: different parts of a problem could be described at different levels of detail, with the level chosen to match the question being asked. For folding studies he used simplified representations in which each amino acid was a small number of sites, allowing the simulation to proceed far longer than would otherwise be possible. His work helped establish that the rules governing protein structure are, to a good approximation, physical, and that they could be captured in a computer program. This philosophy underlies the modern field of protein structure prediction, and it connects directly to the later successes of programs such as Rosetta and AlphaFold, which solve the same problem with vastly greater computing resources.
+
 \subsection*{Nobel Prize-winning Work}
 
 The work for which Michael Levitt was awarded the Nobel Prize in Chemistry in 2013 was described by the Nobel Committee as: "for the development of multiscale models for complex chemical systems".
@@ -68,7 +82,7 @@ His simulations of protein dynamics and folding were among the first to show tha
 
 \subsection*{Later Career and Honors}
 
-Levitt continues his research on computational structural biology at Stanford University.
+Levitt has conducted research on computational structural biology at Stanford University.
 
 \subsection*{Legacy}
 
@@ -82,6 +96,8 @@ Levitt's coarse-grained models and his work on simulating protein dynamics and f
 
 "Theoretical Studies of Enzymic Reactions: Dielectric, Electrostatic and Steric Stabilization of the Carbonium Ion in the Reaction of Lysozyme" (Journal of Molecular Biology, 1976)
 
+"Computer Simulation of Protein Folding" (Nature, 1975)
+
 \clearpage
 
 \section{Arieh Warshel}
@@ -93,6 +109,12 @@ Arieh Warshel was born in 1940 in Sde Nahum, Israel.
 \subsection*{Career and Major Research}
 
 Warshel earned bachelor's and master's degrees at the Technion--Israel Institute of Technology and a doctorate from the Weizmann Institute of Science in 1969. He became a professor at the University of Southern California, where he pioneered methods that combine quantum mechanics for reacting bonds with classical mechanics for the surrounding atoms.
+
+His training combined physics, chemistry, and a strong interest in the biological function of molecules. After doctoral work at the Weizmann Institute, where he built early computational models of proteins and of the light-driven proton pump bacteriorhodopsin, he worked with Michael Levitt at Cambridge. The two collaborators realized that a single theoretical method could not treat an entire enzyme: the bonds that are broken and formed demand quantum mechanics, while the thousands of surrounding atoms can be described classically. Their 1976 study of the lysozyme reaction, in which a sugar bond is cleaved, was the first demonstration of this combined approach.
+
+\subsection*{The Work in Detail}
+
+The QM/MM method divides a reacting system into a quantum region, usually a small number of atoms where electrons are rearranged, and a molecular mechanics region, the rest of the system, which provides the environment. Warshel developed practical schemes for coupling the two regions and for computing the free energy of reactions along their reaction paths. He also introduced the empirical valence bond method, in which the key states of a reaction are represented by simple valence structures and their mixing is calibrated against experiment. These methods allowed him to address a long-standing question: how enzymes achieve their enormous rate accelerations. His calculations emphasized the role of electrostatic effects, showing that the active sites of enzymes are preorganized to stabilize the transition state of the reaction, a result that connected structural biology to catalysis in a quantitative way.
 
 \subsection*{Nobel Prize-winning Work}
 
@@ -106,7 +128,7 @@ His calculations explained how enzymes accelerate reactions by stabilizing trans
 
 \subsection*{Later Career and Honors}
 
-Warshel continues his research on enzyme mechanisms and computational chemistry at the University of Southern California.
+Warshel has conducted research on enzyme mechanisms and computational chemistry at the University of Southern California.
 
 \subsection*{Legacy}
 
@@ -120,8 +142,8 @@ Warshel's development of QM/MM methods, combining quantum mechanics with molecul
 
 "Theoretical Studies of Enzymic Reactions: Dielectric, Electrostatic and Steric Stabilization of the Carbonium Ion in the Reaction of Lysozyme" (Journal of Molecular Biology, 1976)
 
-\clearpage
+"An Empirical Valence Bond Approach for Comparing Reactions in Solutions and in Enzymes" (Journal of the American Chemical Society, 1980)
 
 \section*{Chapter Summary}
 
-The 2013 prize recognized the development of multiscale models that combine quantum and classical mechanics to simulate complex chemical systems. These methods allow chemists to compute how reactions proceed in enzymes and large molecules, a foundation of modern computational chemistry.
+Martin Karplus, Michael Levitt, and Arieh Warshel developed multiscale computational models that combine different levels of physical description. Their work made it possible to simulate biomolecular motion and enzyme reactions while treating the chemically active region with greater detail.

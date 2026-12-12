@@ -5,6 +5,12 @@
 \usepackage{hyperref}
 \usepackage{geometry}
 \geometry{margin=1in}
+% Allow long scientific names and chapter headings to break more gracefully.
+\setlength{\emergencystretch}{3em}
+\tolerance=2000
+\hfuzz=3pt
+\hbadness=10000
+\vbadness=10000
 
 \title{Nobel Prize in Chemistry}
 \author{}
@@ -18,6 +24,9 @@
 
 \chapter*{Preface}
 This volume collects the Nobel Prizes in Chemistry from 1901 to the present. Each chapter details the laureates, their prize-winning work, and the scientific context of their achievements.
+
+\section*{Sources and editorial note}
+Prize years, laureates, prize shares, and official motivations were checked against the Nobel Foundation's complete chemistry list: \url{https://www.nobelprize.org/prizes/lists/all-nobel-prizes-in-chemistry/}. Biographical and scientific statements should be read as concise historical summaries; the Nobel Foundation's individual prize pages and Nobel lectures are the primary references for further verification.
 
 \include{chapters/chapter_1901.tex}
 \include{chapters/chapter_1902.tex}
